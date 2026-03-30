@@ -6,7 +6,7 @@ Agent entry point for WorldMonitor. Read this first, then follow links for depth
 
 Real-time global intelligence dashboard. TypeScript SPA (Vite + Preact) with 86 panel components, 60+ Vercel Edge API endpoints, a Tauri desktop app with Node.js sidecar, and a Railway relay service. Aggregates 30+ external data sources (geopolitics, military, finance, climate, cyber, maritime, aviation).
 
-## Repository Map
+## Repository Map 111
 
 ```
 .
